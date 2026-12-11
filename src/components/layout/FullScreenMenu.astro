@@ -1,4 +1,5 @@
 ---
+import { socialLinks as allSocialLinks } from "../../data/socialLinks";
 import LanguageSwitcher from "../LanguageSwitcher.astro";
 import { defaultLang, useTranslations, type Lang } from "../../i18n/index";
 import { getLocalizedPath } from "../../i18n/utils";
@@ -39,18 +40,10 @@ const navItems = [
     },
 ];
 
-const socialLinks = [
-    {
-        href: "https://github.com/J0nasW",
-        label: "GitHub",
-        icon: "github",
-    },
-    {
-        href: "https://www.linkedin.com/in/jonas-wilinski-a31a35143/",
-        label: "LinkedIn",
-        icon: "linkedin",
-    },
-];
+const socialLinks = ["github", "linkedin"].map((id) => {
+    const link = allSocialLinks.find((l) => l.id === id)!;
+    return { href: link.href, label: link.label, icon: id };
+});
 
 const isActive = (href: string) => {
     // Normalize paths for comparison

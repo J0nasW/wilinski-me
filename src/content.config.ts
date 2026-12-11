@@ -45,6 +45,9 @@ const publications = defineCollection({
 		logo: z.string().optional(),
 		bibtex: z.string().optional(),
 		tldr: z.string().optional(),
+		// Short venue label, e.g. "Findings of EMNLP 2026". Set it to list the paper on the PDF CV.
+		// These files are generated: edit career-jw/data/publications/, then `npm run export` there.
+		cv: z.string().optional(),
 		keyPoints: z.array(z.string()).optional(),
 	}),
 });

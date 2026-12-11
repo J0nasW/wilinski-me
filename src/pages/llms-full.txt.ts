@@ -20,7 +20,7 @@ export const GET: APIRoute = async () => {
     line();
     line(profile.availability.en);
     line();
-    line(`CV as PDF: ${site}/jonas-wilinski-cv.pdf`);
+    line(`CV as PDF: ${site}/jonas-wilinski-cv.pdf (German: ${site}/jonas-wilinski-lebenslauf.pdf)`);
 
     line();
     line('## Work Experience');

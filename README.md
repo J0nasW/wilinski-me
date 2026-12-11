@@ -49,6 +49,18 @@ npm run build
 npm run preview
 ```
 
+## CV data
+
+CV, projects, publications, profile links and the contact card come from a
+separate private repo, **career-jw**. It also builds the
+application letters and the CVs with phone and photo, which never come here.
+
+    cd ../career-jw && npm run export
+
+writes `src/data/career.generated.ts`, `src/content/publications/*.md` and
+`public/jonas-wilinski-cv.pdf` / `jonas-wilinski-lebenslauf.pdf`. Don't edit
+those files here; change the YAML in career-jw, export, then commit here.
+
 ## Deployment
 
 The project includes a Dockerfile for containerized deployment:
